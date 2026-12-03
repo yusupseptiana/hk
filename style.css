@@ -1,0 +1,223 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f8;
+    color: #222;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h1 { 
+    margin-bottom: 8px; 
+}
+
+h3 { 
+    margin-top: 28px; 
+}
+
+hr { 
+    border: 0; 
+    border-top: 1px solid #d5dae1; 
+}
+
+.menu a {
+    display: inline-block;
+    padding: 7px 14px;
+    background: #fff;
+    border: 1px solid #cfd5dd;
+    border-radius: 6px;
+    color: #1f4e8c;
+    text-decoration: none;
+    margin-right: 6px;
+}
+
+.menu a:hover { 
+    background: #e7eef8; 
+}
+
+.menu a.aktif { 
+    background: #1f4e8c; 
+    color: #fff; 
+    border-color: #1f4e8c; 
+}
+
+.pesan {
+    background: #e8f4ea;
+    border: 1px solid #b6d9bb;
+    color: #1e5a2a;
+    padding: 9px 12px;
+    border-radius: 6px;
+}
+
+.pesan:empty { 
+    display: none; 
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    margin: 10px 0 20px;
+    border: 1px solid #d5dae1;
+}
+
+th, td { 
+    padding: 9px 10px; 
+    border-bottom: 1px solid #e3e7ec; 
+    text-align: left; 
+    vertical-align: middle; 
+}
+
+th { 
+    background: #1f4e8c; 
+    color: #fff; 
+    font-weight: 600; 
+}
+
+tr:nth-child(even) td { 
+    background: #f8fafc; 
+}
+
+td form { 
+    margin: 0; 
+}
+
+input[type=text], input[type=date], select {
+    padding: 6px 8px;
+    border: 1px solid #b9c1cc;
+    border-radius: 5px;
+    background: #fff;
+    font-size: 14px;
+}
+button {
+    padding: 7px 14px;
+    background: #1f4e8c;
+    color: #fff;
+    border: 0;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover { 
+    background: #163a69; 
+}
+
+.menu { 
+    display: flex; 
+    flex-wrap: wrap; 
+    align-items: center; 
+    gap: 6px; 
+}
+
+.menu .pengguna { 
+    margin-left: auto; 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+}
+
+.menu .pengguna span { 
+    color: #555; 
+    font-size: 14px; 
+}
+
+.lencana { 
+    display: inline-block; 
+    padding: 4px 10px; 
+    border-radius: 12px; 
+    font-size: 13px; 
+    background: #e3e7ec; 
+}
+
+.lencana.selesai { 
+    background: #d8efdc; 
+    color: #1e5a2a; 
+}
+
+.lencana.belum { 
+    background: #fde8c8; 
+    color: #8a4b00; 
+}
+
+.lencana.tunda { 
+    background: #e1e7f8; 
+    color: #2a3f8a; 
+}
+
+.kotak-login {
+    max-width: 340px;
+    margin: 70px auto;
+    background: #fff;
+    border: 1px solid #d5dae1;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.kotak-login h1 { 
+    font-size: 22px; 
+    margin-top: 0; 
+}
+
+.kotak-login label { 
+    display: block; 
+    margin-top: 12px; 
+    font-size: 14px; 
+}
+
+.kotak-login input { 
+    width: 100%; 
+    box-sizing: border-box; 
+    margin-top: 4px; 
+    padding: 8px; 
+    border: 1px solid #b9c1cc; 
+    border-radius: 5px; 
+}
+
+.kotak-login button { 
+    width: 100%; 
+    margin-top: 18px; 
+    padding: 9px; 
+}
+
+.galat { 
+    background: #fdecea; 
+    border: 1px solid #f3b9b3; 
+    color: #8a1f17; 
+    padding: 9px 12px; 
+    border-radius: 6px; 
+}
+
+.navminggu { 
+    display: flex; 
+    flex-wrap: wrap; 
+    align-items: center; 
+    gap: 8px; 
+    margin: 14px 0; 
+}
+
+.navminggu a { 
+    padding: 7px 14px; 
+    background: #fff; 
+    border: 1px solid #cfd5dd; 
+    border-radius: 6px; 
+    color: #1f4e8c; 
+    text-decoration: none; 
+}
+
+.navminggu a:hover { 
+    background: #e7eef8; 
+}
+
+.navminggu form { 
+    margin-left: auto; 
+}
+
+.tautan-bawah { 
+    margin: 16px 0 0; 
+    font-size: 14px; 
+    text-align: center; 
+}
+
+.tautan-bawah a { 
+    color: #1f4e8c; 
+}
